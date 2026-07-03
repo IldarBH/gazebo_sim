@@ -16,6 +16,11 @@
             filename="gz-sim-scene-broadcaster-system"
             name="gz::sim::systems::SceneBroadcaster">
         </plugin>
+        <!-- User Commands Plugin -->
+        <plugin
+            filename="gz-sim-user-commands-system"
+            name="gz::sim::systems::UserCommands">
+        </plugin>
         
         <!-- Sun Light -->
         <light type="directional" name="sun">
