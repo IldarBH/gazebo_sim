@@ -30,7 +30,7 @@ Following are the individual steps to run the simulation:
     ros2 launch gazebo_sim start_world.launch.py \
       world_sdf:=<path_to_sdf_file>
     ```
-    `world_sdf` should be set to the path of the SDF world file you want to load. Default is `base_world.sdf` located in the `worlds` directory of the package.
+    Use `-s` to see details.
 
 2. Spawn a model into the world:
     ```bash
@@ -38,11 +38,18 @@ Following are the individual steps to run the simulation:
       model_urdf:=<path_to_urdf> \
       world_name:=<world_name> \
       model_name:=<model_name> \
-      z:=<z_height>
+      x:=<x_position> \
+      y:=<y_position> \
+      z:=<z_position> \
+      R:=<roll_angle> \
+      P:=<pitch_angle> \
+      Y:=<yaw_angle>
     ```
+    Use `-s` to see details.
 
 3. Start the ROS-Gazebo bridge:
     ```bash
     ros2 launch gazebo_sim start_bridge.launch.py \
       model_urdf:=<path_to_urdf>
     ```
+    Use `-s` to see details.
