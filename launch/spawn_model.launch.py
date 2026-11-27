@@ -1,13 +1,10 @@
-from gazebo_sim.launch_utils import PACKAGE_PATH
+from gazebo_sim.launch_utils import DEFAULT_MODEL_PATH
 from ament_index_python.packages import get_package_share_directory
 
 from launch import LaunchDescription
 from launch.actions import DeclareLaunchArgument, LogInfo
 from launch.substitutions import LaunchConfiguration
 from launch_ros.actions import Node
-
-DEFAULT_URDF_MODEL = 'base_model.urdf'
-DEFAULT_MODEL_PATH = f"{PACKAGE_PATH}/models/{DEFAULT_URDF_MODEL}"
 
 def generate_launch_description():
     urdf_file = LaunchConfiguration('model_urdf')

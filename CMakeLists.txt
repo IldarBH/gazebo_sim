@@ -11,9 +11,11 @@ find_package(ament_cmake_python REQUIRED)
 
 # Install launch files
 install(DIRECTORY 
+  config
   launch
   worlds
   models
+  bridges
   DESTINATION share/${PROJECT_NAME}/
 )
 

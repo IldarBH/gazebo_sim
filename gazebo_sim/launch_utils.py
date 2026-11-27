@@ -7,4 +7,12 @@ try:
 except PackageNotFoundError:
     raise RuntimeError(f"Package '{PACKAGE_NAME}' not found. Ensure it is built and sourced correctly.")
 
-DEFAULT_BRIDGE_CONFIG = str(Path(PACKAGE_PATH) / 'config' / 'bridge.yaml')
+
+DEFAULT_SDF_WORLD = 'base_world.sdf'
+DEFAULT_WORLD_PATH = f"{PACKAGE_PATH}/worlds/{DEFAULT_SDF_WORLD}"
+
+DEFAULT_URDF_MODEL = 'base_model.urdf'
+DEFAULT_MODEL_PATH = f"{PACKAGE_PATH}/models/{DEFAULT_URDF_MODEL}"
+
+DEFAULT_BRIDGE_YAML = 'base_bridge.yaml'
+DEFAULT_BRIDGE_PATH = f"{PACKAGE_PATH}/bridges/{DEFAULT_BRIDGE_YAML}"

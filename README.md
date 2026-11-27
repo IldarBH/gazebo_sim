@@ -50,6 +50,7 @@ Following are the individual steps to run the simulation:
 3. Start the ROS-Gazebo bridge:
     ```bash
     ros2 launch gazebo_sim start_bridge.launch.py \
-      model_urdf:=<path_to_urdf>
+      model_urdf:=<path_to_urdf> \
+      bridge_config:=<path_to_yaml>
     ```
     Use `-s` to see details.
