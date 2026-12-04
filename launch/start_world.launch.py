@@ -19,7 +19,6 @@ def generate_launch_description():
         PythonLaunchDescriptionSource(gz_sim_launch_path),
         launch_arguments={'gz_args': world_sdf_path, 'on_exit_shutdown': 'True'}.items()
     )
- 
     return LaunchDescription([
        world_sdf_file_arg, 
        gz_launch_action

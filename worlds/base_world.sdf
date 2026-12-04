@@ -16,6 +16,11 @@
             filename="gz-sim-scene-broadcaster-system"
             name="gz::sim::systems::SceneBroadcaster">
         </plugin>
+        <!-- User Commands Plugin -->
+        <plugin
+            filename="gz-sim-user-commands-system"
+            name="gz::sim::systems::UserCommands">
+        </plugin>
         
         <!-- Sun Light -->
         <light type="directional" name="sun">
@@ -36,24 +41,24 @@
             <static>true</static>
             <link name="link">
                 <collision name="collision">
-                <geometry>
-                    <plane>
-                        <normal>0 0 1</normal>
-                    </plane>
-                </geometry>
+                    <geometry>
+                        <plane>
+                            <normal>0 0 1</normal>
+                        </plane>
+                    </geometry>
                 </collision>
                 <visual name="visual">
-                <geometry>
-                    <plane>
-                    <normal>0 0 1</normal>
-                    <size>20 20</size>
-                    </plane>
-                </geometry>
-                <material>
-                    <ambient>0.5 0.5 0.5 1</ambient>
-                    <diffuse>0.6 0.55 0.5 1</diffuse>
-                    <specular>0.2 0.2 0.2 1</specular>
-                </material>
+                    <geometry>
+                        <plane>
+                            <normal>0 0 1</normal>
+                            <size>20 20</size>
+                        </plane>
+                    </geometry>
+                    <material>
+                        <ambient>0.5 0.5 0.5 1</ambient>
+                        <diffuse>0.6 0.55 0.5 1</diffuse>
+                        <specular>0.2 0.2 0.2 1</specular>
+                    </material>
                 </visual>
             </link>
         </model>
@@ -62,26 +67,26 @@
             <static>true</static>
             <pose>10.0 0 0.5 0 0 0</pose>
             <link name="link">
-            <collision name="collision">
-                <geometry>
-                    <plane>
-                        <normal>-1 0 0</normal>
-                    </plane>
-                </geometry>
-            </collision>
-            <visual name="visual">
-                <geometry>
-                    <plane>
-                        <normal>-1 0 0</normal>
-                        <size>1 20</size>
-                    </plane>
-                </geometry>
-                <material>
-                    <ambient>0.8 0.2 0.2 1</ambient>
-                    <diffuse>0.8 0.2 0.2 1</diffuse>
-                    <specular>0.8 0.2 0.2 1</specular>
-                </material>
-            </visual>
+                <collision name="collision">
+                    <geometry>
+                        <plane>
+                            <normal>-1 0 0</normal>
+                        </plane>
+                    </geometry>
+                </collision>
+                <visual name="visual">
+                    <geometry>
+                        <plane>
+                            <normal>-1 0 0</normal>
+                            <size>1 20</size>
+                        </plane>
+                    </geometry>
+                    <material>
+                        <ambient>0.8 0.2 0.2 1</ambient>
+                        <diffuse>0.8 0.2 0.2 1</diffuse>
+                        <specular>0.8 0.2 0.2 1</specular>
+                    </material>
+                </visual>
             </link>
         </model>
 
@@ -89,26 +94,26 @@
             <static>true</static>
             <pose>-10.0 0 0.5 0 0 0</pose>
             <link name="link">
-            <collision name="collision">
-                <geometry>
-                    <plane>
-                        <normal>1 0 0</normal>
-                    </plane>
-                </geometry>
-            </collision>
-            <visual name="visual">
-                <geometry>
-                    <plane>
-                        <normal>1 0 0</normal>
-                        <size>1 20</size>
-                    </plane>
-                </geometry>
-                <material>
-                    <ambient>0.8 0.2 0.2 1</ambient>
-                    <diffuse>0.8 0.2 0.2 1</diffuse>
-                    <specular>0.8 0.2 0.2 1</specular>
-                </material>
-            </visual>
+                <collision name="collision">
+                    <geometry>
+                        <plane>
+                            <normal>1 0 0</normal>
+                        </plane>
+                    </geometry>
+                </collision>
+                <visual name="visual">
+                    <geometry>
+                        <plane>
+                            <normal>1 0 0</normal>
+                            <size>1 20</size>
+                        </plane>
+                    </geometry>
+                    <material>
+                        <ambient>0.8 0.2 0.2 1</ambient>
+                        <diffuse>0.8 0.2 0.2 1</diffuse>
+                        <specular>0.8 0.2 0.2 1</specular>
+                    </material>
+                </visual>
             </link>
         </model>
 
@@ -116,26 +121,26 @@
             <static>true</static>
             <pose>0 10.0 0.5 0 0 0</pose>
             <link name="link">
-            <collision name="collision">
-                <geometry>
-                    <plane>
-                        <normal>0 -1 0</normal>
-                    </plane>
-                </geometry>
-            </collision>
-            <visual name="visual">
-                <geometry>
-                    <plane>
-                        <normal>0 -1 0</normal>
-                        <size>20 1</size>
-                    </plane>
-                </geometry>
-                <material>
-                    <ambient>0.8 0.2 0.2 1</ambient>
-                    <diffuse>0.8 0.2 0.2 1</diffuse>
-                    <specular>0.8 0.2 0.2 1</specular>
-                </material>
-            </visual>
+                <collision name="collision">
+                    <geometry>
+                        <plane>
+                            <normal>0 -1 0</normal>
+                        </plane>
+                    </geometry>
+                </collision>
+                <visual name="visual">
+                    <geometry>
+                        <plane>
+                            <normal>0 -1 0</normal>
+                            <size>20 1</size>
+                        </plane>
+                    </geometry>
+                    <material>
+                        <ambient>0.8 0.2 0.2 1</ambient>
+                        <diffuse>0.8 0.2 0.2 1</diffuse>
+                        <specular>0.8 0.2 0.2 1</specular>
+                    </material>
+                </visual>
             </link>
         </model>
 
@@ -143,26 +148,26 @@
             <static>true</static>
             <pose>0 -10.0 0.5 0 0 0</pose>
             <link name="link">
-            <collision name="collision">
-                <geometry>
-                    <plane>
-                        <normal>0 1 0</normal>
-                    </plane>
-                </geometry>
-            </collision>
-            <visual name="visual">
-                <geometry>
-                    <plane>
-                        <normal>0 1 0</normal>
-                        <size>20 1</size>
-                    </plane>
-                </geometry>
-                <material>
-                    <ambient>0.8 0.2 0.2 1</ambient>
-                    <diffuse>0.8 0.2 0.2 1</diffuse>
-                    <specular>0.8 0.2 0.2 1</specular>
-                </material>
-            </visual>
+                <collision name="collision">
+                    <geometry>
+                        <plane>
+                            <normal>0 1 0</normal>
+                        </plane>
+                    </geometry>
+                </collision>
+                <visual name="visual">
+                    <geometry>
+                        <plane>
+                            <normal>0 1 0</normal>
+                            <size>20 1</size>
+                        </plane>
+                    </geometry>
+                    <material>
+                        <ambient>0.8 0.2 0.2 1</ambient>
+                        <diffuse>0.8 0.2 0.2 1</diffuse>
+                        <specular>0.8 0.2 0.2 1</specular>
+                    </material>
+                </visual>
             </link>
         </model>
 

@@ -188,12 +188,11 @@
     <gazebo reference="lidar_frame">
         <sensor name="lidar" type="gpu_lidar">
             <topic>/sensors/lidar</topic>
-            <frame_id>lidar_frame</frame_id>
             <update_rate>10</update_rate>
             <lidar>
                 <scan>
                     <horizontal>
-                        <samples>640</samples>
+                        <samples>360</samples>
                         <resolution>1</resolution>
                         <min_angle>-3.14159</min_angle>
                         <max_angle>3.14159</max_angle>
@@ -218,7 +217,6 @@
     <gazebo reference="imu_frame">
         <sensor name="imu_sensor" type="imu">
             <topic>/sensors/imu</topic>
-            <frame_id>imu_frame</frame_id>
             <update_rate>100</update_rate>\
             <imu>
                 <angular_velocity>
