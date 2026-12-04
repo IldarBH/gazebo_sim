@@ -20,8 +20,21 @@ source install/setup.bash
 
 Start all components:
 ```bash
-ros2 launch gazebo_sim start_sim.launch.py
+ros2 launch gazebo_sim start_sim.launch.py \
+  world_sdf:=<path_to_sdf_file> \
+  model_urdf:=<path_to_urdf> \
+  world_name:=<world_name> \
+  model_name:=<model_name> \
+  x:=<x_position> \
+  y:=<y_position> \
+  z:=<z_position> \
+  R:=<roll_angle> \
+  P:=<pitch_angle> \
+  Y:=<yaw_angle> \
+  bridge_config:=<path_to_yaml> \
 ```
+
+Use `-s` to see details.
 
 Following are the individual steps to run the simulation:
 
